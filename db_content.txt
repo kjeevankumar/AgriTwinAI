@@ -1,0 +1,7 @@
+=== FARMS ===
+{'id': 1, 'farmer_name': 'Ramesh', 'location': 'Guntur', 'soil_type': 'Clay Black Soil', 'land_area': 2.0, 'created_at': '2026-06-06 05:51:49'}
+{'id': 2, 'farmer_name': 'K JEEVAN KUMAR ', 'location': 'BAHIRAPURAM ', 'soil_type': 'Clay Black Soil', 'land_area': 3.0, 'created_at': '2026-06-06 06:55:05'}
+
+=== CROPS ===
+{'id': 1, 'farm_id': 1, 'crop_type': 'Rice (వరి)', 'crop_age': 30, 'growth_stage': 'Vegetative'}
+{'id': 2, 'farm_id': 2, 'crop_type': 'Maize (మొక్కజొన్న)', 'crop_age': 30, 'growth_stage': 'Vegetative'}

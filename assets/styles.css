@@ -1,0 +1,379 @@
+/* AgriTwin AI - Custom Stylesheet */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap');
+
+/* Main Page Overrides */
+html, body, [class*="css"] {
+    font-family: 'Outfit', 'Inter', sans-serif;
+}
+
+.stApp {
+    background-color: #F8FAF9 !important;
+}
+
+/* Tighten Streamlit default paddings & push header down below Streamlit toolbar */
+div.block-container {
+    padding-top: 5.5rem !important;
+    padding-bottom: 2rem !important;
+    padding-left: 2rem !important;
+    padding-right: 2rem !important;
+    max-width: 95% !important;
+}
+
+/* Sidebar Styling */
+section[data-testid="stSidebar"] {
+    background-color: #06341B !important;
+    color: #ffffff !important;
+}
+
+section[data-testid="stSidebar"] hr {
+    border-color: #0F492B !important;
+}
+
+/* Sidebar navigation buttons overrides (matches active/inactive mockup theme) */
+[data-testid="stSidebar"] button[kind="primary"] {
+    background-color: #116F3E !important;
+    color: white !important;
+    border-color: #116F3E !important;
+    justify-content: flex-start !important;
+    text-align: left !important;
+    padding-left: 15px !important;
+}
+[data-testid="stSidebar"] button[kind="primary"]:hover {
+    background-color: #0C522E !important;
+    border-color: #0C522E !important;
+}
+
+[data-testid="stSidebar"] button[kind="secondary"] {
+    background-color: transparent !important;
+    color: #CCD6D3 !important;
+    border: 1px solid #0F492B !important;
+    justify-content: flex-start !important;
+    text-align: left !important;
+    padding-left: 15px !important;
+}
+[data-testid="stSidebar"] button[kind="secondary"]:hover {
+    background-color: #0C522E !important;
+    color: white !important;
+    border-color: #116F3E !important;
+}
+
+
+/* Welcome banner styling */
+.welcome-banner {
+    background-color: #ffffff;
+    border: 1px solid #E5E9E8;
+    border-radius: 12px;
+    padding: 12px 18px;
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.02);
+}
+
+/* KPI Metric Cards (mockup flex layout) */
+.metric-card-custom {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 12px 16px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+    border: 1px solid #ECEEEF;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 90px;
+}
+
+.kpi-circle-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    flex-shrink: 0;
+}
+
+/* Circular Health score widget */
+.circular-score-ring {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    border: 5px solid #22C55E;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.kpi-texts {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.kpi-header {
+    font-size: 11px;
+    color: #6C7A81;
+    font-weight: 600;
+}
+
+.kpi-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-top: 2px;
+}
+
+.kpi-status {
+    font-size: 12.5px;
+    font-weight: 700;
+}
+
+.kpi-val {
+    font-size: 20px;
+    font-weight: 700;
+    color: #1F2E2B;
+}
+
+/* Specific colors matching mockup */
+.bg-red-light { background-color: #FEF2F2; color: #991B1B; }
+.bg-blue-light { background-color: #EFF6FF; color: #1E40AF; }
+.bg-green-light { background-color: #F0FDF4; color: #166534; }
+.bg-purple-light { background-color: #FAF5FF; color: #6B21A8; }
+
+.status-green { color: #166534; }
+.status-orange { color: #C2410C; }
+.status-blue { color: #1D4ED8; }
+.status-purple { color: #6B21A8; }
+
+/* Grid Cards */
+.grid-card {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+    border: 1px solid #ECEEEF;
+    margin-bottom: 12px;
+    height: 100%;
+}
+
+.grid-card-header {
+    font-size: 14px;
+    font-weight: 700;
+    color: #0E351E;
+    border-bottom: 1.5px solid #F0F3F2;
+    padding-bottom: 8px;
+    margin-bottom: 10px;
+}
+
+/* Custom button styling */
+.custom-btn {
+    background-color: #ffffff;
+    color: #086F38;
+    border: 1.5px solid #086F38;
+    border-radius: 8px;
+    padding: 6px 14px;
+    font-weight: 600;
+    font-size: 12.5px;
+    text-align: center;
+    cursor: pointer;
+    width: 100%;
+}
+
+/* AI Advisory Box */
+.advisory-container {
+    background-color: #F0FAF5;
+    border: 1px solid #D1EBE0;
+    border-radius: 12px;
+    padding: 12px 18px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* --- High-Contrast Light Theme Overrides for Widgets --- */
+
+/* Fix text and label colors in main content area to prevent white-on-white */
+div.block-container h1, 
+div.block-container h2, 
+div.block-container h3, 
+div.block-container h4, 
+div.block-container h5, 
+div.block-container h6 {
+    color: #0E351E !important;
+}
+
+div.block-container p,
+div.block-container span,
+div.block-container label,
+div.block-container div[data-testid="stWidgetLabel"] p,
+div.block-container div[data-testid="stMarkdownContainer"] p {
+    color: #2F3E3B !important;
+}
+
+/* Style all text input and text area fields to be white with dark text */
+div.block-container input,
+div.block-container textarea,
+div[data-testid="stTextInput"] input, 
+div[data-testid="stTextArea"] textarea {
+    background-color: #ffffff !important;
+    color: #2F3E3B !important;
+    border: 1.5px solid #C5CFCD !important;
+    border-radius: 8px !important;
+}
+
+/* Style input fields on focus */
+div.block-container input:focus,
+div.block-container textarea:focus,
+div[data-testid="stTextInput"] input:focus,
+div[data-testid="stTextArea"] textarea:focus {
+    border-color: #086F38 !important;
+    box-shadow: 0 0 0 2px rgba(8, 111, 56, 0.1) !important;
+}
+
+/* Fix placeholders */
+div.block-container input::placeholder,
+div.block-container textarea::placeholder {
+    color: #9EADBA !important;
+    opacity: 1 !important;
+}
+
+/* Fix Streamlit File Uploader and Audio Input widget background contrast */
+div[data-testid="stFileUploader"],
+div[data-testid="stAudioInput"] {
+    background-color: #ffffff !important;
+    border: 1.5px solid #ECEEEF !important;
+    border-radius: 12px !important;
+    padding: 12px !important;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.02) !important;
+}
+
+/* Fix primary button style (overrides default red buttons to green theme) */
+button[kind="primary"] {
+    background-color: #086F38 !important;
+    color: #ffffff !important;
+    border: 1.5px solid #086F38 !important;
+    font-weight: 600 !important;
+    border-radius: 8px !important;
+}
+
+button[kind="primary"]:hover {
+    background-color: #0C522E !important;
+    border-color: #0C522E !important;
+    color: #ffffff !important;
+}
+
+/* Fix secondary buttons in the main content area */
+div.block-container button[kind="secondary"] {
+    background-color: #ffffff !important;
+    color: #086F38 !important;
+    border: 1.5px solid #086F38 !important;
+    font-weight: 600 !important;
+    border-radius: 8px !important;
+}
+
+div.block-container button[kind="secondary"]:hover {
+    background-color: #F0FAF5 !important;
+    color: #0C522E !important;
+    border-color: #0C522E !important;
+}
+
+/* Style forms */
+div[data-testid="stForm"] {
+    background-color: #ffffff !important;
+    border: 1px solid #ECEEEF !important;
+    border-radius: 12px !important;
+    padding: 15px !important;
+}
+
+/* Style for header voice assistant button */
+div[data-testid="column"]:nth-child(3) button {
+    background-color: #F0FAF5 !important;
+    color: #086F38 !important;
+    border: 1px solid #D1EBE0 !important;
+    border-radius: 20px !important;
+    padding: 4px 12px !important;
+    font-size: 11px !important;
+    font-weight: 600 !important;
+    min-height: unset !important;
+    height: auto !important;
+    box-shadow: none !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    margin-top: 5px !important;
+}
+
+div[data-testid="column"]:nth-child(3) button:hover {
+    background-color: #E6F4EA !important;
+    border-color: #A3E2C9 !important;
+    color: #0C522E !important;
+}
+
+/* --- Sidebar Forms, Expanders, & Input Contrast Overrides --- */
+
+/* Force sidebar expanders and forms to have a dark green background that matches the sidebar theme */
+section[data-testid="stSidebar"] div[data-testid="stForm"],
+section[data-testid="stSidebar"] div[data-testid="stExpander"],
+section[data-testid="stSidebar"] .streamlit-expanderHeader,
+section[data-testid="stSidebar"] .streamlit-expanderContent,
+section[data-testid="stSidebar"] div[data-testid="stExpander"] > div {
+    background-color: #06341B !important;
+    border: 1px solid #0F492B !important;
+    color: #ffffff !important;
+}
+
+/* Ensure all labels, helper text, and markdown texts in the sidebar are white for maximum readability */
+section[data-testid="stSidebar"] label,
+section[data-testid="stSidebar"] p,
+section[data-testid="stSidebar"] span,
+section[data-testid="stSidebar"] div[data-testid="stWidgetLabel"] p,
+section[data-testid="stSidebar"] div[data-testid="stMarkdownContainer"] p,
+section[data-testid="stSidebar"] div.streamlit-expanderHeader p {
+    color: #ffffff !important;
+}
+
+/* Style all sidebar inputs (text inputs, selects, number inputs) to be clean white with dark text */
+section[data-testid="stSidebar"] input,
+section[data-testid="stSidebar"] select,
+section[data-testid="stSidebar"] div[role="combobox"],
+section[data-testid="stSidebar"] div[data-testid="stSelectbox"] [data-baseweb="select"],
+section[data-testid="stSidebar"] div[data-testid="stNumberInput"] input {
+    background-color: #ffffff !important;
+    color: #2F3E3B !important;
+    border: 1px solid #C5CFCD !important;
+    border-radius: 6px !important;
+}
+
+/* Style sidebar number input increment/decrement buttons to be light grey with dark text */
+section[data-testid="stSidebar"] div[data-testid="stNumberInput"] button {
+    background-color: #F8FAF9 !important;
+    color: #2F3E3B !important;
+    border: 1px solid #C5CFCD !important;
+}
+
+section[data-testid="stSidebar"] div[data-testid="stNumberInput"] button:hover {
+    background-color: #ECEEEF !important;
+}
+
+/* Style sidebar form submit button as a beautiful premium green button */
+section[data-testid="stSidebar"] button[type="submit"] {
+    background-color: #116F3E !important;
+    color: #ffffff !important;
+    border: 1px solid #116F3E !important;
+    width: 100% !important;
+    border-radius: 8px !important;
+    font-weight: 600 !important;
+    padding: 6px 12px !important;
+}
+
+section[data-testid="stSidebar"] button[type="submit"]:hover {
+    background-color: #0C522E !important;
+    border-color: #0C522E !important;
+}
+
+
+

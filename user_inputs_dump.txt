@@ -1,0 +1,262 @@
+
+=========================================
+STEP 0
+=========================================
+<USER_REQUEST>
+PRD: 
+# PRODUCT REQUIREMENTS DOCUMENT (PRD)
+
+# AGRITWIN AI
+
+## Telugu-First Digital Farm Twin & Agricultural Intelligence Platform
+
+Version: 1.0
+Project Type: Hackathon MVP with Scalable Architecture
+Platform: Web Application
+Deployment: Streamlit Cloud
+
+---
+
+# 1. PRODUCT OVERVIEW
+
+AgriTwin AI is a multilingual agricultural intelligence platform designed to help farmers make informed decisions regarding crop diseases, irrigation planning, fertilizer application, weather risks, and overall farm health.
+
+The platform combines:
+
+* Crop Image Analysis
+* Weather Intelligence
+* Satellite Intelligence
+* AI Advisory
+* Telugu Voice Interaction
+* Bilingual Dashboard (Telugu & English)
+
+The objective is to provide actionable recommendations rather than raw data.
+
+---
+
+# 2. PROBLEM STATEMENT
+
+Farmers face challenges in:
+
+* Identifying crop diseases early
+* Determining irrigation timing
+* Selecting proper fertilizers
+* Understanding weather impacts
+* Accessing agricultural experts
+
+Existing solutions are fragmented and often unavailable in local languages.
+
+The platform should answer:
+
+* What is the problem?
+* Why is it happening?
+* What action should be taken?
+* When should it be taken?
+
+---
+
+# 3. PRODUCT VISION
+
+Create a Digital Twin of a farm that continuously analyzes farm conditions and provides localized recommendations through AI and satellite intelligence.
+
+---
+
+# 4. TARGET USERS
+
+Primary Users:
+
+* Small Farmers
+* Medium Farmers
+* Tenant Farmers
+
+Secondary Users:
+
+* Agricultural Officers
+* Agri Consultants
+* Research Organizations
+
+---
+
+# 5. CORE FEATURES
+
+## Feature 1: Crop Disease Detection
+
+Purpose:
+Detect crop diseases using uploaded crop images.
+
+Input:
+
+* Crop Image
+
+Output:
+
+* Disease Name
+* Severity Level
+* Confidence Score
+* Suggested Treatment
+* Prevention Methods
+
+Example:
+Disease: Leaf Blight
+Severity: Moderate
+Confidence: 88%
+
+---
+
+## Feature 2: Smart Irrigation Recommendation
+
+Purpose:
+Pro
+<truncated 10908 bytes>
+te conversational AI.
+
+Farmer can ask:
+
+* Disease Questions
+* Irrigation Questions
+* Fertilizer Questions
+* Weather Questions
+
+Responses must follow selected language.
+
+==================================================
+
+VOICE ASSISTANT
+
+Support:
+
+Input:
+
+* Telugu Voice
+* English Voice
+
+Output:
+
+* Telugu Voice
+* English Voice
+
+Use:
+
+* Whisper
+* gTTS
+
+==================================================
+
+DATABASE DESIGN
+
+Create tables:
+
+farms
+crop_analysis
+recommendations
+weather_data
+reports
+history
+
+Include schema definitions.
+
+==================================================
+
+PROJECT STRUCTURE
+
+Generate complete folder structure first.
+
+Example:
+
+app/
+components/
+pages/
+services/
+utils/
+database/
+assets/
+translations/
+
+Keep code modular.
+
+==================================================
+
+DELIVERABLES
+
+1. Folder Structure
+2. Database Schema
+3. Environment Variables
+4. Backend Services
+5. Frontend Pages
+6. Streamlit Components
+7. API Integrations
+8. Deployment Instructions
+9. Requirements.txt
+10. README.md
+
+==================================================
+
+DEVELOPMENT STRATEGY
+
+Do NOT generate the entire project at once.
+
+Work in phases:
+
+Phase 1:
+Folder Structure
+
+Phase 2:
+Database
+
+Phase 3:
+Language System
+
+Phase 4:
+UI Dashboard
+
+Phase 5:
+Weather Module
+
+Phase 6:
+Disease Module
+
+Phase 7:
+Irrigation Module
+
+Phase 8:
+Fertilizer Module
+
+Phase 9:
+Voice Assistant
+
+Phase 10:
+Deployment
+
+After each phase:
+
+* Explain implementation
+* Generate complete code
+* Wait for confirmation before moving to next phase.
+
+Act as a senior engineer and build the project exactly according to the PRD and attached dashboard design.
+
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-06T11:01:24+05:30.
+</ADDITIONAL_METADATA>
+<USER_SETTINGS_CHANGE>
+The user changed setting `Model Selection` from None to Gemini 3.5 Flash (Medium). No need to comment on this change if the user doesn't ask about it. If reporting what model you are, please use a human readable name instead of the exact string.
+</USER_SETTINGS_CHANGE>
+=========================================
+STEP 405
+=========================================
+<USER_REQUEST>
+now i want explanation how can we make the results only based on the farmer input that we already mention in that prd inorder to achive that i wnat your guide if you want any data sets to train i will give you . also if the farmer register with different names an details the all information should be update emidetly . through achive this i wnat steps and guide 
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-06T12:37:17+05:30.
+</ADDITIONAL_METADATA>
+=========================================
+STEP 459
+=========================================
+<USER_REQUEST>
+ go through our PRD what are the input we required from former make sure to integrate in this 
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-06T12:48:31+05:30.
+</ADDITIONAL_METADATA>

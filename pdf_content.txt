@@ -1,0 +1,157 @@
+
+--- Page 1 ---
+ADDITIONAL FEATURE: MULTILINGUAL
+DASHBOARD SYSTEM
+Feature Name
+Dynamic Language Switching Dashboard
+Purpose
+Enable farmers and agricultural professionals to use the platform in their preferred language.
+The entire application interface should dynamically switch between supported languages without requiring
+page reloads or separate applications.
+Supported Languages (Phase 1)
+Telugu
+English
+Future Expansion:
+Hindi
+Tamil
+Kannada
+Marathi
+User Flow
+Scenario 1
+User opens application.
+Default Language:
+English
+User selects:
+"తెలుగు"
+1. 
+2. 
+• 
+• 
+• 
+• 
+1
+--- Page 2 ---
+System immediately converts:
+Dashboard
+Buttons
+Forms
+Reports
+Recommendations
+Voice Responses
+into Telugu.
+Scenario 2
+User selects:
+English
+System converts entire dashboard into English.
+Dashboard Components Affected
+Navigation Menu
+English:
+Home Dashboard Crop Analysis Recommendations Settings
+Telugu:
+హోమ్ డాష్బోర్డ్ పంట విశ్లేషణ సిఫారు్సులు సెట్టిం్సు
+Input Forms
+English:
+Crop Type
+Telugu:
+పంట రకం
+• 
+• 
+• 
+• 
+• 
+• 
+2
+--- Page 3 ---
+English:
+Crop Age
+Telugu:
+పంట వయసు్సు
+English:
+Upload Crop Image
+Telugu:
+పంట చిత్రం అ శ్లే డ్ చేయండి
+Recommendation Cards
+English:
+Irrigation Required
+Telugu:
+నీపారుదల అవసరం
+English:
+Fertilizer Recommendation
+Telugu:
+ఎరువు సిఫారు్సు
+English:
+Disease Detected
+Telugu:
+3
+--- Page 4 ---
+వ్యాధి గుర్తించబడింది
+Voice Assistant Language Synchronization
+Dashboard Language = Telugu
+Voice Input:
+Telugu
+Voice Output:
+Telugu
+Dashboard Language = English
+Voice Input:
+English
+Voice Output:
+English
+AI Recommendation Translation
+All AI-generated recommendations must be automatically translated into the selected dashboard language.
+Example:
+English Output:
+Heavy rainfall expected tomorrow. Delay fertilizer application.
+Telugu Output:
+రేపు భారీ వర్షం వచేచ్చే అవకాశం ఉంది. ఎరువుల డకాన్ని యిదా వేయండి.
+4
+--- Page 5 ---
+Downloadable Reports
+Generated reports must follow the selected language.
+If dashboard language is Telugu:
+Generate Telugu Report
+If dashboard language is English:
+Generate English Report
+Technical Requirements
+Translation Layer
+Responsibilities:
+UI Translation
+Recommendation Translation
+Report Translation
+Language State Manager
+Responsibilities:
+Store selected language
+Apply language across entire application
+Synchronize AI responses
+MVP Implementation
+Phase 1
+Language Toggle:
+[ English ] [ తెలుగు ]
+Supported:
+✓ Dashboard Translation
+• 
+• 
+• 
+• 
+• 
+• 
+5
+--- Page 6 ---
+✓ AI Recommendation Translation
+✓ Voice Output Translation
+✓ Report Translation
+Future Expansion
+Real-Time Voice Conversation
+Multi-Language Switching
+Regional Dialect Support
+Offline Translation Support
+Business Value
+Improves Farmer Accessibility
+Increases Adoption
+Reduces Learning Curve
+Supports Government and Enterprise Usage
+Enables Rural Digital Inclusion
+Success Metric
+100% of dashboard content should dynamically switch between Telugu and English without requiring a
+page refresh.
+The selected language should remain active throughout the user session.
+6

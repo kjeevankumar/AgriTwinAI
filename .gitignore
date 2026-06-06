@@ -1,0 +1,40 @@
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local environments
+.venv/
+venv/
+ENV/
+env/
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# API Keys and local secrets
+.env
+.env.local
+.env.development
+.env.production
+.env.staging
+.streamlit/secrets.toml
+
+# Temporary uploaded leaf images and visual outputs
+assets/uploads/*
+!assets/uploads/mock_leaf_*.png
+dataset/healthy/*
+dataset/leaf_blight/*
+dataset/rust/*
+dataset/spot/*
+dataset/deficiency/*
+!dataset/**/.gitkeep
+!assets/uploads/.gitkeep
+
+# IDE files
+.vscode/
+.idea/
+.DS_Store
